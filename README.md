@@ -112,6 +112,7 @@ The `api.json` file updates automatically with each commit, allowing you to requ
 - [bestfetch](https://gitlab.com/Maxb0tbeep/bestfetch) - A customizable, beautiful, and blazing fast system fetch, powered by Nim. `Nim`
 - [Catnap](https://github.com/iinsertNameHere/catnap) - A playful, simple system-information concatenation tool. `Nim`
 - [CrabFetch](https://github.com/LivacoNew/CrabFetch) - An extremely fast, featureful and customizable command-line fetcher. `Rust`
+- [calmy](https://github.com/slntly/calmy) - A minimal, calm system fetch with an animated steaming mug of tea. `Gleam`
 - [customfetch](https://github.com/Toni500github/customfetch) - Highly customizable and fast system information fetch (or neofetch-like) program. It's also a GTK3 app and android widget. `C++`
 - [disfetch](https://github.com/q60/disfetch) - Yet another \*nix distro fetching program, but less complex. `Shell`
 - [Haxefetch](https://github.com/ACoolioDude/Haxefetch) - Haxefetch is fetch program inspired by neofetch, fastfetch, pfetch, nerdfetch, hyfetch and so on. `Haxe`
