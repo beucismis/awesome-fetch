@@ -127,6 +127,7 @@ The `api.json` file updates automatically with each commit, allowing you to requ
 - [qfetch](https://git.sr.ht/~lost/qfetch) - C implementation of pfetch written to be quick. `C`
 - [ratfetch](https://github.com/tuna4ll/ratfetch) - A system fetch that does not stop at one frame. `Rust`
 - [richfetch](https://github.com/Rizen54/richfetch) - A richly customisable fetch util which provides a ton lot of information. `Python`
+- [sf](https://github.com/slntly/sf) - Tiny pfetch-like system information tool for Linux x86-64 written in pure FASM assembly (1000 bytes). `Assembly`
 - [sfetch](https://github.com/Frolleks/sfetch) - A simple system fetch CLI tool written in Shell. `Shell`
 - [slackfetch](https://github.com/r1w1s1/slackfetch) - Minimal system information utility for Slackware. `Shell`
 - [smfetch](https://github.com/agahemir/smfetch) - A fetch tool written in bash with less than 150 lines of code. `Shell`
