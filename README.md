@@ -66,6 +66,7 @@ The `api.json` file updates automatically with each commit, allowing you to requ
 - [neowofetch](https://github.com/hykilpikonna/hyfetch#running-updated-original-neofetch) - An updated, actively maintained fork of neofetch inside the HyFetch repo. `Shell`
 - [noorfetch](https://codeberg.org/limforge/noorfetch) - Blazingly fast (~1 ms) and cool minimalistic fetch, like rxfetch. `Rust`
 - [pfetch-rs](https://github.com/Gobidev/pfetch-rs) - A pretty system information tool written in Rust. `Rust`
+- [plusafetch](https://github.com/Mark44928/plusafetch) - Fast system fetch in C++23 for Termux and Linux with statusline, trend reports and HTML dashboards. `C++`
 - [pftch](https://codeberg.org/mateowoetam/pftch) - Single-file POSIX system fetcher. `Shell`
 - [Pokefetch](https://github.com/rmccorm4/Pokefetch) - Command-line tool similar to neofetch for looking up pokemon in the terminal. `Python`
 - [profetch](https://github.com/RustemB/profetch) - System information fetcher written in GNU/Prolog. `Prolog`
